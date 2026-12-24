@@ -2,6 +2,12 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "20261224.2356",
+      "published_at": "2026-12-24T16:26:49.119977Z",
+      "notes": "win选群发文修复",
+      "commit": "008d05d2b1e0c68ca925fd4975f9c3595afe16b2"
+    },
+    {
       "version": "20261224.2247",
       "published_at": "2026-12-24T15:04:23.993855Z",
       "notes": "win选群发文修复，复盘页面小优化",
