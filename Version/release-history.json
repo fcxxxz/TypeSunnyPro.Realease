@@ -2,6 +2,12 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "20261230.1457",
+      "published_at": "2026-12-30T07:01:57.689408Z",
+      "notes": "修复windows下shift上屏编码重复的问题",
+      "commit": "56eccce980e358f892e685717d1cab91be87a18e"
+    },
+    {
       "version": "20261226.1629",
       "published_at": "2026-12-26T08:50:51.783991Z",
       "notes": "修复发文时已有预测却未附带、每段结束后重复弹窗的问题\n\n新增提示管理，可分别关闭七类提示，也可一键恢复。\n合并重复的 QQ 异常提醒。",
